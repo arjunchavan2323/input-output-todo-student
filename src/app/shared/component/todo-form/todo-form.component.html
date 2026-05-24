@@ -1,0 +1,16 @@
+
+
+
+<div class="card">
+    <div class="card-body">
+        <h1>{{isineditmode ?"update" :'Add Todo'}}</h1>
+        <div class="form-group">
+            <label for="">TodoItem</label>
+            <input type="text" class="form-control" #TodoItem>
+        </div>
+
+        <button mat-raised-button color="primary" (click)="onaddtodo()" class="btn-block"*ngIf="!isineditmode">Add Todo</button>
+        <button mat-raised-button color="primary" (click)="onupdate()" class="btn-block"*ngIf="isineditmode">update</button>
+
+    </div>
+</div>
